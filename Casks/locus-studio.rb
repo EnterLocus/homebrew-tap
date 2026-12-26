@@ -1,6 +1,6 @@
 cask "locus-studio" do
-  version "1.4.2,27"
-  sha256 "ffddb57a7d407db5472d9063f7e12747a0c78ec4a7b33a2367eed237c1075e38"
+  version "1.4.3,28"
+  sha256 "c17b9502340369ce5af16bc732dac2ed3c679e75302d3ac815e38df4b2ce3ac9"
 
   url "https://github.com/EnterLocus/locus-support/releases/download/locus-studio-v#{version.csv.first}-b#{version.csv.second}/LocusStudio-#{version.csv.first}-b#{version.csv.second}.dmg"
   name "Locus Studio"
